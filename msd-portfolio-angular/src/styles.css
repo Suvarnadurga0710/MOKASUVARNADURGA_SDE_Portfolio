@@ -1528,3 +1528,44 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
     width: min(100%, 420px);
   }
 }
+/* GLOBAL RESPONSIVE CONTENT SIZING */
+@media (min-width: 901px) {
+
+  /* Section spacing */
+  .section,
+  .section-shell {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  /* Section headings */
+  .section-heading h2 {
+    font-size: clamp(34px, 3.5vw, 52px);
+    line-height: 1.1;
+  }
+
+  /* General headings */
+  h3 {
+    font-size: clamp(21px, 2vw, 28px);
+  }
+
+  /* Paragraphs */
+  p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* Cards */
+  .project-card,
+  .skill-card,
+  .experience-card,
+  .education-card {
+    padding: 22px;
+  }
+
+  /* Buttons */
+  .btn,
+  .button {
+    font-size: 14px;
+  }
+}
