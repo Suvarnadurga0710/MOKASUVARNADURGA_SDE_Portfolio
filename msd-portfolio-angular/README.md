@@ -69,11 +69,12 @@ Vishnu Institute of Technology, Bhimavaram
 
 Moka Suvarna Durga
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Suvarnadurga0710
 
-LinkedIn: Add your LinkedIn profile URL
+LinkedIn: https://www.linkedin.com/in/suvarna-durga-moka/
 
-Email: Add your professional email address
+Email: mokasuvarnadurga0@gmail.com
+
 
 Designed and developed by Moka Suvarna Durga.
 
