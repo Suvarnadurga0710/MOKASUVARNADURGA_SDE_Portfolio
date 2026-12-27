@@ -1,36 +1,80 @@
-# MSD — Moka Suvarna Durga Portfolio
+# MSD | Moka Suvarna Durga
 
-A single-page Angular portfolio website using a white, light-cyan and deep-cyan professional palette.
+### Software Developer | Full Stack Developer
 
-## Requirements
-- Node.js (LTS recommended)
-- npm
+Welcome to my personal developer portfolio! This website showcases my technical skills, projects, education, internship experience, and achievements.
 
-## Run locally
-1. Extract the ZIP.
-2. Open the extracted `msd-portfolio-angular` folder in VS Code.
-3. Open a terminal in that folder.
-4. Run:
+## About Me
 
-   ```bash
-   npm install
-   npm start
-   ```
+I am **Moka Suvarna Durga**, a B.Tech Information Technology student passionate about software development and building practical technology solutions.
 
-5. Open **http://localhost:3000**. The start script is configured to use port 3000.
+I enjoy developing full-stack applications, solving problems, and continuously learning new technologies.
 
-## Build
-```bash
-npm run build
-```
+## Portfolio Highlights
 
-## Resume
-The supplied Resume is included at `public/assets/Suvarna_Resume.pdf`. The portfolio has both **View Resume** and **Download Resume** links.
+- **About:** Professional introduction and career interests.
+- **Experience:** Internship and professional experience.
+- **Skills:** Programming languages, frameworks, and development tools.
+- **Projects:** Academic and personal software development projects.
+- **Technical Platforms:** Tools and platforms I work with.
+- **Education:** Academic background and achievements.
+- **Contact:** Connect with me for opportunities and collaborations.
 
-## Update profile links
-Edit `src/app/app.component.html` to update the LeetCode, GitHub and LinkedIn links.
+## Technical Skills
 
-## Notes
-- CodeChef and GeeksforGeeks are intentionally not included.
-- The phone number and education details are taken from the supplied Resume.
-- This project is an Angular 19 standalone application. `node_modules` is intentionally not included; install dependencies with `npm install`.
+| Category | Technologies |
+|---|---|
+| Programming | Java, SQL |
+| Frontend | Angular, HTML, CSS, JavaScript |
+| Backend | Spring Boot, REST APIs |
+| Database | MySQL |
+| Tools | Git, GitHub, VS Code, Postman |
+| Platforms | Salesforce, Vercel |
+
+## Featured Projects
+
+### FoodBridge
+A food-waste management platform designed to connect food donors with people and organizations in need.
+
+**Technologies:** Java, Spring Boot, Angular, MySQL.
+
+### E-Assessment Platform
+An online assessment platform developed during my software development internship.
+
+**Technologies:** Full Stack Development.
+
+### Events Management System
+A web application for managing events and related activities.
+
+**Technologies:** Node.js, Express.js, Firebase.
+
+## Internship Experience
+
+**Software Developer Intern – AVK Tech Solutions Pvt. Ltd.**
+
+October 2025 – February 2026
+
+- Worked on software development activities.
+- Gained practical experience in application development.
+- Improved technical and professional skills.
+
+## Education
+
+**Bachelor of Technology – Information Technology**
+
+Vishnu Institute of Technology, Bhimavaram
+
+2023 – 2027
+**##Contact**
+
+Moka Suvarna Durga
+
+GitHub: https://github.com/YOUR_USERNAME
+
+LinkedIn: Add your LinkedIn profile URL
+
+Email: Add your professional email address
+
+Designed and developed by Moka Suvarna Durga.
+
+© 2026 Moka Suvarna Durga. All Rights Reserved.
