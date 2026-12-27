@@ -1,0 +1,508 @@
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="MSD portfolio">MSD</a>
+  <button class="menu-toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen" aria-label="Open navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="main-nav" [class.open]="menuOpen" aria-label="Main navigation">
+    <a href="#about" (click)="closeMenu()">About</a>
+    <a href="#experience" (click)="closeMenu()">Experience</a>
+    <a href="#skills" (click)="closeMenu()">Skills</a>
+    <a href="#projects" (click)="closeMenu()">Projects</a>
+    <a href="#profiles" (click)="closeMenu()">Technical Platforms</a>
+    <a href="#education" (click)="closeMenu()">Education</a>
+    <a href="#achievements" (click)="closeMenu()">Achievements</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero section-shell">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-line"></span> SOFTWARE DEVELOPER · INDIA</p>
+      <h1> <span class="typing-name">Moka Suvarna Durga</span></h1>
+<p class="hero-quote">
+  "𝒞𝓇𝑒𝒶𝓉𝒾𝓃𝑔 𝒮𝑜𝓁𝓊𝓉𝒾𝑜𝓃𝓈.<br>
+  𝒟𝑒𝓋𝑒𝓁𝑜𝓅𝒾𝓃𝑔 𝒮𝑜𝒻𝓉𝓌𝒶𝓇𝑒.<br>
+  𝐿𝒶𝓈𝓉𝒾𝓃𝑔 𝐼𝓂𝓅𝒶𝒸𝓉."
+</p>
+      <p class="hero-summary">I build thoughtful, reliable web applications by bringing together clean interfaces, strong backend logic, and practical problem-solving.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-meta"><span>SOFTWARE DEVELOPER</span><i></i><span>FULL STACK DEVELOPMENT</span></div>
+    </div>
+    <div class="hero-art" aria-label="Developer identity visual">
+      <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+      <div class="code-card">
+        <div class="code-top"><div class="window-dots"><b></b><b></b><b></b></div><span>developer.ts</span><span class="code-status">●</span></div>
+        <div class="code-content">
+          <p><span class="code-muted">01</span> <span class="code-purple">const</span> <span class="code-cyan">developer</span> = &#123;</p>
+          <p><span class="code-muted">02</span> &nbsp; name: <span class="code-green">'MSD'</span>,</p>
+          <p><span class="code-muted">03</span> &nbsp; role: <span class="code-green">'Software Developer'</span>,</p>
+          <p><span class="code-muted">04</span> &nbsp; focus: <span class="code-green">'Full Stack'</span>,</p>
+          <p><span class="code-muted">05</span> &nbsp; mindset: <span class="code-green">'Keep learning'</span></p>
+          <p><span class="code-muted">06</span> &#125;;</p>
+          <p class="code-last"><span class="code-muted">07</span> <span class="code-cyan">developer</span>.create(); <span class="cursor">▍</span></p>
+        </div>
+        <div class="code-bottom"><span><b class="live-dot"></b> Full Stack Development</span><span>IND / 2027</span></div>
+      </div>
+      <div class="floating-chip chip-top"><span class="chip-icon">⌘</span><span><b>Software Developer</b><small>Build · Solve · Learn</small></span></div>
+      <div class="floating-chip chip-bottom"><span class="chip-icon chip-icon-light">✳</span><span><b>Full Stack</b><small>Java · Angular</small></span></div>
+      <div class="hero-vertical">DESIGN · DEVELOP · DELIVER</div>
+    </div>
+    <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+  </section>
+
+  <section class="section section-about" id="about">
+    <div class="section-heading">
+      <div><p class="eyebrow">01 / ABOUT</p><h2>A little <span>about me.</span></h2></div>
+    </div>
+    <div class="about-layout">
+      <div class="about-statement"><span class="quote-mark">“</span><p>Technology is most powerful when it solves real problems and makes everyday experiences better.</p><span class="statement-rule"></span><small>MY APPROACH</small></div>
+      <div class="about-description">
+        <p class="lead">I’m Moka Suvarna Durga, a Software Developer with hands-on experience in building full-stack applications and backend services.</p>
+        <p>My work brings together Java, Spring Boot, Angular, REST APIs and SQL. During my internship at AVK Tech Solutions, I gained practical experience across the software development lifecycle, from requirement analysis and UI implementation to API development, database integration, testing and debugging.</p>
+        <p>I enjoy learning by building, solving problems, and creating applications that are useful, dependable and thoughtfully designed.</p>
+      </div>
+    </div>
+    <div class="quick-facts">
+      <article class="fact-card"><span class="fact-number">01</span><span class="fact-label">INTERNSHIP</span><h3>SDE Intern</h3><p><strong>AVK Tech Solutions</strong></p></article>
+      <article class="fact-card fact-featured"><span class="fact-number">02</span><span class="fact-label">EXPERIENCE</span><h3>Full Stack Developer</h3><p>Application & API development</p></article>
+      <article class="fact-card"><span class="fact-number">03</span><span class="fact-label">EDUCATION</span><h3> 2027 Graduate</h3><p>B.Tech Information Technology<br>Undergraduate</p></article>
+    </div>
+  </section>
+
+  <section class="section section-experience" id="experience">
+    <div class="section-heading">
+      <div><p class="eyebrow">02 / EXPERIENCE</p><h2>Experience that shaped my <span>practice.</span></h2></div>
+      <p class="section-side-quote">“Every meaningful product starts with a problem worth solving.”</p>
+    </div>
+    <article class="experience-card">
+      <div class="experience-top">
+        <div><span class="pill">INTERNSHIP</span><h3>AVK Tech Solutions Pvt. Ltd.</h3><p class="company">Software Development Intern </p><p><span>Hyderabad, Telangana.</span></p></div>
+        <div class="experience-date">OCT 2025 — FEB 2026</div>
+      </div>
+      <div class="experience-body">
+        <div class="experience-intro"><span class="large-index">01</span><p>Contributed to the development of an online E-Assessment Platform, gaining practical exposure to full-stack development and collaborative software engineering.</p></div>
+        <div class="experience-details">
+          <div><span class="detail-label">WHAT I WORKED ON</span><ul><li>Worked with Java, Spring Boot and Angular for backend and frontend development.</li><li>Participated in requirement analysis, UI implementation and REST API development.</li><li>Contributed to database integration, testing and debugging activities.</li><li>Practised SDLC and Agile/Scrum workflows with GitHub collaboration and Vercel deployment exposure.</li></ul></div>
+          <div><span class="detail-label">TECHNOLOGIES</span><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Angular</span><span>REST APIs</span><span>PostgreSQL</span><span>GitHub</span><span>Vercel</span></div></div>
+        </div>
+      </div>
+    </article>
+   </section> <!-- Close Experience section -->
+
+<section class="section section-toolkit" id="skills">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">03 / ENGINEERING TOOLKIT</p>
+      <h2>My Engineering <span>Toolkit.</span></h2>
+    </div>
+  </div>
+
+  
+<div class="toolkit-groups">
+
+  <div class="toolkit-card">
+    <span class="detail-label">01 / CORE</span>
+    <h3>Programming</h3>
+    <p>Java </p>
+  </div>
+
+  <div class="toolkit-card">
+    <span class="detail-label">02 / FRAMEWORKS</span>
+    <h3>Frameworks & Platforms</h3>
+    <p>Spring Boot <br> Angular <br>PrimeNG <br>Salesforce</p>
+  </div>
+
+  <div class="toolkit-card">
+    <span class="detail-label">03 / FRONTEND</span>
+    <h3>Frontend Development</h3>
+    <p>Angular Standalone Components</p>
+  </div>
+
+  <div class="toolkit-card">
+    <span class="detail-label">04 / BACKEND</span>
+    <h3>Backend Development</h3>
+    <p>Java 21 <br> Spring Boot <br> REST APIs <br>DTOs <br> JWT Authentication</p>
+  </div>
+
+  <div class="toolkit-card">
+    <span class="detail-label">05 / DATABASE & CLOUD</span>
+    <h3>Data & Storage</h3>
+    <p>MySql</p>
+  </div>
+
+  <div class="toolkit-card">
+    <span class="detail-label">06 / TESTING</span>
+    <h3>API & Application Testing</h3>
+    <p>Postman <br>
+      · API Integration</p>
+  </div>
+
+  <div class="toolkit-card">
+    <span class="detail-label">07 / DEVELOPER TOOLS</span>
+    <h3>Development Workflow</h3>
+    <p>Maven <br> Git <br>GitHub <br> VS Code <br> Spring Boot CLI</p>
+  </div>
+   <div class="toolkit-card">
+  <span class="detail-label">08 / CORE CONCEPTS</span>
+  <h3>Core Concepts & Principles</h3>
+  <p>OOP <br>AI/ML Fundamentals <br> SDLC <br> DBMS</p>
+</div>
+</div>
+
+</section>
+<section class="section section-projects" id="projects">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">04 / SELECTED PROJECTS</p>
+      <h2>Projects built with <span>purpose.</span></h2>
+    </div>
+    <p class="section-side-quote">
+      "Turning ideas into practical software solutions."
+    </p>
+  </div>
+
+  <div class="project-list">
+
+    <!-- PROJECT 01 -->
+    <article class="project-card">
+      <div class="project-visual">
+        <div class="visual-window">
+          <div class="visual-bar">
+            <i></i><i></i><i></i>
+            <span>assessment.app</span>
+          </div>
+          <div class="visual-inner">
+            <div class="visual-sidebar">
+              <b></b><i></i><i></i><i></i>
+            </div>
+            <div class="visual-main">
+              <small>ASSESSMENT OVERVIEW</small>
+              <b></b>
+              <div class="visual-blocks">
+                <i></i><i></i><i></i>
+              </div>
+              <div class="visual-line"></div>
+              <div class="visual-line short"></div>
+            </div>
+          </div>
+        </div>
+        <span class="visual-caption">FULL-STACK WEB APPLICATION</span>
+      </div>
+
+      <div class="project-copy">
+        <span class="pill">OCT 2025 — FEB 2026</span>
+        <p class="project-kicker">01 / ONLINE ASSESSMENT PLATFORM</p>
+        <h3>Making online assessments easier to manage.</h3>
+        <p>
+          Developed a full-stack web application for managing online
+          assessments and examination workflows. Built Angular frontend
+          components, connected them to Spring Boot REST APIs, implemented
+          backend business logic and integrated PostgreSQL for data
+          persistence. Focused on reliable API integration, workflow
+          accuracy and consistent data handling.
+        </p>
+        <div class="tag-list">
+          <span>Angular</span>
+          <span>Spring Boot</span>
+          <span>PostgreSQL</span>
+          <span>REST APIs</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 02 -->
+    <article class="project-card project-card-secondary">
+      <div class="project-copy">
+        <span class="pill">FEB 2026 — JUN 2026</span>
+        <p class="project-kicker">02 / FOOD WASTE MANAGEMENT</p>
+        <h3>FoodBridge</h3>
+        <p>
+          A platform designed to connect food donors, NGOs, volunteers
+          and recycling centres for efficient surplus food management.
+          Developed Spring Boot REST APIs for registration,
+          authentication, donations, reservations and pickup management,
+          with role-based access control and JWT authentication for
+          secure API access.
+        </p>
+        <div class="tag-list">
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>REST APIs</span>
+          <span>JWT</span>
+          <span>MySQL</span>
+        </div>
+      </div>
+
+      <div class="project-visual project-visual-food">
+        <div class="food-illustration">
+          <span>F</span>
+          <b>FoodBridge</b>
+          <small>Connecting food. Reducing waste.</small>
+          <div class="food-nodes">
+            <i>DONOR</i>
+            <em>→</em>
+            <i>COMMUNITY</i>
+            <em>→</em>
+            <i>IMPACT</i>
+          </div>
+        </div>
+        <span class="visual-caption">PURPOSE-DRIVEN PROJECT</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- 05 / EDUCATION -->
+<section class="section section-education" id="education">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">05 / EDUCATION</p>
+      <h2>Building my <span>foundation.</span></h2>
+    </div>
+    <p class="section-side-quote">
+      "Strong foundations make ambitious ideas possible."
+    </p>
+  </div>
+
+  <div class="education-grid">
+    <a class="education-main education-step"
+       href="#intermediate"
+       aria-label="Undergraduate degree: continue to Intermediate education">
+
+      <div class="education-top">
+        <span class="pill pill-white">UNDERGRADUATE</span>
+        <span class="education-years">2023 — 2027</span>
+      </div>
+
+      <div class="education-content">
+        <p class="education-label">BACHELOR OF TECHNOLOGY</p>
+        <h3>Information<br>Technology</h3>
+        <p class="education-institute">Vishnu Institute of Technology</p>
+        <p class="education-location">Bhimavaram, Andhra Pradesh</p>
+      </div>
+
+      <div class="gpa-display">
+        <div>
+          <strong>9.24</strong>
+          <span>CGPA</span>
+        </div>
+        <span class="gpa-caption">ACADEMIC PERFORMANCE</span>
+      </div>
+
+      <div class="education-decoration">B.Tech</div>
+      
+    </a>
+
+    <div class="education-secondary">
+      <a class="education-small education-step"
+         id="intermediate"
+         href="#secondary"
+         aria-label="Intermediate education: continue to Secondary School">
+
+        <div class="small-card-top">
+          <span class="pill">INTERMEDIATE · MPC</span>
+          <span>2021 — 2023</span>
+        </div>
+
+        <h3>Sri Chaitanya<br>Junior College</h3>
+        <p>Intermediate Education</p>
+
+        <div class="small-gpa">
+          <strong>9.51</strong>
+          <span>GPA</span>
+        </div>
+
+  
+      </a>
+
+      <article class="education-small" id="secondary">
+        <div class="small-card-top">
+          <span class="pill">SECONDARY SCHOOL</span>
+          <span>2020 — 2021</span>
+        </div>
+
+        <h3>ZPHS-<br>Chintalamori</h3>
+        <p>BSEAP-ssc</p>
+
+        <div class="small-gpa">
+          <strong>9.35</strong>
+          <span>GPA</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- 06 / ACHIEVEMENTS -->
+<section class="section section-achievements" id="achievements">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">06 / ACHIEVEMENTS</p>
+      <h2>Milestones & <span>recognition.</span></h2>
+    </div>
+    <p class="section-side-quote">
+      "Every milestone reflects curiosity, consistency and growth."
+    </p>
+  </div>
+
+  <div class="achievement-grid">
+    <article class="achievement-main">
+      <span class="achievement-symbol">✦</span>
+      <p class="eyebrow">GOOGLE CLOUD PROGRAM</p>
+      <h3>Google Cloud Arcade<br>Facilitator</h3>
+      <p>Legendary Swag Holder<br>Facilitator Program <br> Cloud learning and hands-on labs.</p>
+
+      <div class="achievement-footer">
+        <span>GOOGLE CLOUD</span>
+        <span>FACILITATOR PROGRAM</span>
+      </div>
+    </article>
+
+    <div class="achievement-list">
+      <article class="achievement-item">
+        <div class="achievement-icon">✧</div>
+        <div>
+          <span class="detail-label">SALESFORCE</span>
+          <h3>Trailhead Ranger</h3>
+          <p>
+            Completed hands-on learning across Salesforce platform
+            concepts, CRM features and guided Trailhead modules.
+          </p>
+        </div>
+      </article>
+
+      <article class="achievement-item">
+        <div class="achievement-icon">◎</div>
+        <div>
+          <span class="detail-label">PROFESSIONAL MEMBERSHIP</span>
+          <h3>Computer Society of India</h3>
+          <p>
+            CSI Member · Engaging with computing, technology learning
+            and professional community activities.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- 07 / TECHNICAL PLATFORMS -->
+<section class="section section-profiles" id="profiles">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">07 / TECHNICAL PLATFORMS</p>
+      <h2>Connect with my <span>work.</span></h2>
+    </div>
+    <p class="section-side-quote">
+      "Consistency turns practice into progress."
+    </p>
+  </div>
+
+  <p class="profiles-intro">
+    Explore my development work, coding practice and professional profile.
+  </p>
+
+  <div class="profile-grid">
+    <a class="profile-card"
+       href="https://leetcode.com/u/MOKA_SUVARNA_DURGA/"
+       target="_blank" rel="noopener">
+      <span class="profile-index">01</span>
+      <span class="profile-icon">⌁</span>
+      <h3>LeetCode</h3>
+      <p>Problem solving & algorithms</p>
+      <span class="profile-link">VISIT PROFILE ↗</span>
+    </a>
+
+    <a class="profile-card"
+       href="https://github.com/Suvarnadurga0710"
+       target="_blank" rel="noopener">
+      <span class="profile-index">02</span>
+      <span class="profile-icon">⌘</span>
+      <h3>GitHub</h3>
+      <p>Projects & code repositories</p>
+      <span class="profile-link">VISIT PROFILE ↗</span>
+    </a>
+
+    <a class="profile-card"
+       href="https://www.linkedin.com/in/suvarna-durga-moka/"
+       target="_blank" rel="noopener">
+      <span class="profile-index">03</span>
+      <span class="profile-icon">in</span>
+      <h3>LinkedIn</h3>
+      <p>Professional network</p>
+      <span class="profile-link">VISIT PROFILE ↗</span>
+    </a>
+  </div>
+</section>
+
+
+<!-- 08 / CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-heading">
+      <p class="eyebrow">08 / CONTACT</p>
+
+      <p class="thank-you">
+        <span>Thank you for visiting.</span>
+      </p>
+
+      <h2>Let’s turn ideas into<br>meaningful solutions.</h2>
+
+      <p class="contact-note">
+        Have an opportunity, a project idea, or simply want to connect?
+        I’d be glad to hear from you.
+      </p>
+    </div>
+
+    <div class="contact-details">
+      <a class="contact-link"
+         href="mailto:mokasuvarnadurga0@gmail.com">
+        <span class="contact-label">EMAIL</span>
+        <strong>mokasuvarnadurga0&#64;gmail.com</strong>
+        <span>↗</span>
+      </a>
+
+      <a class="contact-link"
+         href="https://www.linkedin.com/in/suvarna-durga-moka/"
+         target="_blank" rel="noopener">
+        <span class="contact-label">LINKEDIN</span>
+        <strong>Let’s connect professionally</strong>
+        <span>↗</span>
+      </a>
+
+     <a
+  href="/SuvarnaDurga-SDE-Resume.pdf"
+  download="SuvarnaDurga-SDE-Resume.pdf"
+  class="resume-btn">
+  Download Resume
+</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">MSD<span>.</span></a>
+
+    <p>Designed & built with purpose by Moka Suvarna Durga.</p>
+
+    <a href="https://www.linkedin.com/in/suvarna-durga-moka/"
+       target="_blank" rel="noopener" aria-label="LinkedIn">
+      in&nbsp; LINKEDIN ↗
+    </a>
+
+    <a href="https://github.com/Suvarnadurga0710"
+       target="_blank" rel="noopener" aria-label="GitHub">
+      ⌘&nbsp; GITHUB ↗
+    </a>
+
+    <span>© 2026 MSD</span>
+  </footer>
+</section>
+
+</main>
