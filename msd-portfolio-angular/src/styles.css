@@ -1528,44 +1528,473 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
     width: min(100%, 420px);
   }
 }
-/* GLOBAL RESPONSIVE CONTENT SIZING */
+/* GLOBAL SIZE REDUCTION — ALL PORTFOLIO SECTIONS */
 @media (min-width: 901px) {
 
-  /* Section spacing */
-  .section,
-  .section-shell {
-    padding-top: 55px;
-    padding-bottom: 55px;
+  /* All sections */
+  .section {
+    padding-top: 65px !important;
+    padding-bottom: 65px !important;
   }
 
-  /* Section headings */
+  /* Section titles */
+  .section-heading {
+    margin-bottom: 32px !important;
+  }
+
   .section-heading h2 {
-    font-size: clamp(34px, 3.5vw, 52px);
-    line-height: 1.1;
+    font-size: clamp(34px, 3.5vw, 48px) !important;
+    line-height: 1.15 !important;
   }
 
-  /* General headings */
-  h3 {
-    font-size: clamp(21px, 2vw, 28px);
+  /* About */
+  .about-intro .lead {
+    font-size: 19px !important;
   }
 
-  /* Paragraphs */
-  p {
-    font-size: 14px;
-    line-height: 1.7;
+  .about-intro p {
+    font-size: 14px !important;
   }
 
-  /* Cards */
-  .project-card,
-  .skill-card,
-  .experience-card,
-  .education-card {
-    padding: 22px;
+  .stat-card {
+    padding: 20px !important;
   }
 
-  /* Buttons */
-  .btn,
-  .button {
-    font-size: 14px;
+  /* Experience */
+  .experience-content {
+    padding: 25px !important;
+  }
+
+  .experience-title h3 {
+    font-size: 22px !important;
+  }
+
+  .experience-summary,
+  .detail-list {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+  }
+
+  /* Projects */
+  .project-art {
+    min-height: 330px !important;
+  }
+
+  .project-info {
+    padding: 25px !important;
+  }
+
+  .project-info h3 {
+    font-size: 28px !important;
+  }
+
+  .project-info > p,
+  .project-info .detail-list {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+  }
+
+  /* Skills */
+  .skill-card {
+    padding: 22px !important;
+    min-height: 190px !important;
+  }
+
+  .skill-card h3 {
+    font-size: 18px !important;
+  }
+
+  .skill-card p {
+    font-size: 13px !important;
+  }
+
+  /* Education */
+  .cgpa-feature {
+    min-height: 330px !important;
+    padding: 25px !important;
+  }
+
+  .cgpa-number {
+    font-size: 76px !important;
+  }
+
+  .education-mini {
+    padding: 20px !important;
+  }
+
+  /* Achievements */
+  .achievement-card {
+    min-height: 220px !important;
+    padding: 22px !important;
+  }
+
+  .achievement-card > p {
+    font-size: 14px !important;
+  }
+
+  /* Contact */
+  .contact-section {
+    padding-top: 60px !important;
+    padding-bottom: 45px !important;
+  }
+}
+/* =====================================
+   GLOBAL COMPACT SIZING — ALL SCREENS
+   ===================================== */
+
+/* All section spacing */
+.section,
+.section-toolkit {
+  padding-top: clamp(55px, 6vw, 85px) !important;
+  padding-bottom: clamp(55px, 6vw, 85px) !important;
+}
+
+/* Hero */
+.hero {
+  padding-top: clamp(30px, 4vw, 55px) !important;
+  padding-bottom: clamp(35px, 4vw, 55px) !important;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5.2vw, 76px) !important;
+  line-height: 1.05 !important;
+}
+
+.hero-quote {
+  font-size: clamp(25px, 3.5vw, 44px) !important;
+  line-height: 1.15 !important;
+  margin: 20px 0 !important;
+}
+
+.hero-summary {
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+.hero-art {
+  min-height: 380px !important;
+}
+
+/* Section headings */
+.section-heading {
+  margin-bottom: 35px !important;
+}
+
+.section-heading h2 {
+  font-size: clamp(32px, 4vw, 54px) !important;
+  line-height: 1.12 !important;
+}
+
+/* About */
+.about-statement {
+  padding: 25px !important;
+}
+
+.about-statement p {
+  font-size: clamp(20px, 2.2vw, 28px) !important;
+}
+
+.about-description p,
+.about-description .lead {
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+.fact-card {
+  min-height: 150px !important;
+  padding: 20px !important;
+}
+
+.fact-card h3 {
+  font-size: 18px !important;
+}
+
+/* Experience */
+.experience-top,
+.experience-body {
+  padding: 25px !important;
+}
+
+.experience-top h3 {
+  font-size: clamp(21px, 2.5vw, 30px) !important;
+}
+
+.experience-intro p {
+  font-size: 16px !important;
+}
+
+.experience-details ul {
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+}
+
+/* Toolkit and technical skills */
+.toolkit-panel {
+  margin: 35px 0 !important;
+  padding: 28px !important;
+}
+
+.toolkit-heading h3 {
+  font-size: clamp(32px, 4vw, 52px) !important;
+}
+
+.toolkit-groups {
+  gap: 18px !important;
+}
+
+.toolkit-groups > div {
+  min-height: 150px !important;
+  padding: 18px !important;
+}
+
+.toolkit-groups p {
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+/* Projects */
+.project-heading {
+  margin: 40px 0 20px !important;
+}
+
+.project-heading h3 {
+  font-size: clamp(25px, 3vw, 36px) !important;
+}
+
+.project-card {
+  min-height: 300px !important;
+}
+
+.project-visual {
+  min-height: 280px !important;
+}
+
+.project-copy {
+  padding: 25px !important;
+}
+
+.project-copy h3,
+.project-copy h4 {
+  font-size: clamp(21px, 2.5vw, 30px) !important;
+}
+
+.project-copy > p:not(.project-kicker) {
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+}
+
+/* Education */
+.education-main {
+  min-height: 360px !important;
+  padding: 25px !important;
+}
+
+.education-content h3 {
+  font-size: clamp(34px, 4vw, 52px) !important;
+}
+
+.gpa-display strong {
+  font-size: 44px !important;
+}
+
+.education-small {
+  min-height: 180px !important;
+  padding: 20px !important;
+}
+
+.education-small h3 {
+  font-size: 21px !important;
+}
+
+/* Achievements */
+.achievement-main {
+  min-height: 350px !important;
+  padding: 25px !important;
+}
+
+.achievement-main h3 {
+  font-size: clamp(30px, 3.5vw, 44px) !important;
+}
+
+.achievement-item {
+  padding: 20px !important;
+}
+
+.achievement-item h3 {
+  font-size: 17px !important;
+}
+
+.achievement-item p,
+.achievement-main > p:not(.eyebrow) {
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+}
+
+/* Profiles */
+.profile-card {
+  min-height: 190px !important;
+  padding: 22px !important;
+}
+
+.profile-card h3 {
+  font-size: 20px !important;
+}
+
+.profile-card p,
+.profiles-intro {
+  font-size: 13px !important;
+}
+
+/* Contact */
+.contact-section {
+  padding-top: 60px !important;
+}
+
+.contact-inner {
+  padding-bottom: 45px !important;
+}
+
+.thank-you {
+  font-size: clamp(48px, 6vw, 76px) !important;
+}
+
+.contact-heading h2 {
+  font-size: clamp(25px, 3vw, 38px) !important;
+}
+
+.contact-note {
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+.contact-link {
+  padding: 14px 0 !important;
+}
+
+.contact-link strong {
+  font-size: 13px !important;
+}
+
+.resume-download {
+  font-size: 13px !important;
+  padding: 12px 18px !important;
+}
+
+.site-footer {
+  min-height: 65px !important;
+}
+
+/* Mobile and tablet */
+@media (max-width: 900px) {
+  .section-heading h2 {
+    font-size: clamp(30px, 6vw, 44px) !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 7vw, 58px) !important;
+  }
+
+  .hero-quote {
+    font-size: clamp(26px, 4.5vw, 38px) !important;
+  }
+
+  .toolkit-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .section-projects,
+  .section-education,
+  .section-achievements,
+  .section-profiles {
+    min-height: auto !important;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 680px) {
+  .section,
+  .section-toolkit {
+    padding: 55px 20px !important;
+  }
+
+  .hero {
+    padding: 55px 22px 65px !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 10vw, 52px) !important;
+  }
+
+  .hero-quote {
+    font-size: clamp(25px, 7.5vw, 36px) !important;
+  }
+
+  .hero-art {
+    min-height: 300px !important;
+  }
+
+  .section-heading {
+    margin-bottom: 25px !important;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(29px, 8vw, 40px) !important;
+  }
+
+  .about-statement p {
+    font-size: 21px !important;
+  }
+
+  .quick-facts,
+  .profile-grid,
+  .toolkit-groups {
+    grid-template-columns: 1fr !important;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .project-card-secondary .project-copy,
+  .project-card-secondary .project-visual {
+    order: initial !important;
+  }
+
+  .project-visual {
+    min-height: 230px !important;
+  }
+
+  .education-main {
+    min-height: 320px !important;
+  }
+
+  .education-secondary {
+    grid-template-columns: 1fr !important;
+  }
+
+  .achievement-list {
+    grid-template-columns: 1fr !important;
+  }
+
+  .contact-inner {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+
+  .contact-details {
+    padding-top: 10px !important;
+  }
+
+  .thank-you {
+    font-size: clamp(45px, 12vw, 65px) !important;
+  }
+
+  .contact-heading h2 {
+    font-size: 25px !important;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+    padding: 18px 0;
   }
 }
