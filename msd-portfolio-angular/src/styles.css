@@ -1998,3 +1998,30 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
     padding: 18px 0;
   }
 }
+/* Footer text size reduction */
+.site-footer {
+  font-size: 8px !important;
+}
+
+.footer-brand {
+  font-size: 16px !important;
+}
+
+.site-footer p,
+.site-footer > a:not(.footer-brand),
+.site-footer > span {
+  font-size: 8px !important;
+  letter-spacing: 0.04em !important;
+}
+
+@media (max-width: 680px) {
+  .footer-brand {
+    font-size: 14px !important;
+  }
+
+  .site-footer p,
+  .site-footer > a:not(.footer-brand),
+  .site-footer > span {
+    font-size: 7px !important;
+  }
+}
